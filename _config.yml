@@ -1,0 +1,14 @@
+title: Julia Köbrich
+description: Doing research connecting peace research and social psychology
+theme: minima
+
+email: julia.koebrich@giga-hamburg.de
+github_username: juliakoebrich
+bluesky_username: juliakoebrich.bsky.social
+linkedin_username: juliakoebrich
+
+header_pages:
+  - research.md
+  - publications.md
+  - teaching.md
+  - contact.md
