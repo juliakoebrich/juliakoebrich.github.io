@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<footer class="site-footer">
+  <div class="wrapper footer-flex">
+
+    <p class="footer-copy">&copy; {{ site.time | date: '%Y' }} Julia Köbrich. Hosted on GitHub Pages.</p>
+
+    <div class="footer-icons">
+      {% if site.email %}
+      <a href="mailto:{{ site.email }}" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      {% endif %}
+      {% if site.github_username %}
+      <a href="https://github.com/{{ site.github_username }}" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      {% endif %}
+      {% if site.bluesky_username %}
+      <a href="https://bsky.app/profile/{{ site.bluesky_username }}" aria-label="Bluesky"><i class="fa-brands fa-bluesky"></i></a>
+      {% endif %}
+      {% if site.linkedin_username %}
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      {% endif %}
+    </div>
+
+  </div>
+</footer>
