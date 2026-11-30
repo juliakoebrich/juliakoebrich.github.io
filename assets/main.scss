@@ -3,8 +3,8 @@
 
 // ----- Colors and width -----
 $content-width: 1000px;        // wider page, so two columns fit
-$brand-color: #61716D;         // link color (dark green)
-$background-color: mix(#FF8300, #ffffff, 7%);    // light orange cream background
+$brand-color: #5f7363;         // link color (dark green)
+$background-color: #fcf0d8;    // light orange cream background
 
 @import "minima";
 
@@ -35,18 +35,27 @@ $background-color: mix(#FF8300, #ffffff, 7%);    // light orange cream backgroun
 // ----- Footer -----
 .footer-flex {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-between;   // text left, icons right
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
 }
 
+// Remove minima's invisible extra element that pushed the icons to the middle
+.footer-flex::after {
+  display: none;
+}
+
 .footer-copy { margin: 0; }
+
+.footer-icons {
+  display: flex;
+  gap: 1.2rem;                      // space between icons
+}
 
 .footer-icons a {
   color: $brand-color;
   font-size: 1.4rem;
-  margin-left: 1rem;
 }
 
 .footer-icons a:hover {
