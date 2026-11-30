@@ -10,7 +10,7 @@ layout: default
 
 ## Moin.
 
-I am a Research Fellow at the [German Institute for Global and Area Studies](https://www.giga-hamburg.de/en) in Hamburg and a postdoc in the INTER-MIN project at [ERCOMER](https://ercomer.eu/), Utrecht University.
+I am a Research Fellow at the [German Institute for Global and Area Studies](https://www.giga-hamburg.de/en){:target="_blank"} in Hamburg and a postdoc in the INTER-MIN project at [ERCOMER](https://ercomer.eu/){:target="_blank"}, Utrecht University.
 
 My research at the intersection of Peace and Conflict Studies and Social Psychology advances both the theoretical understanding of what peace is and the empirical study of how it can be sustained and strengthened.
 
