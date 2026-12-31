@@ -24,6 +24,8 @@ Hoffmann, Lisa, **Julia Köbrich**, Eric Stollenwerk, and Matthias Basedau. 2024
 **Köbrich, Julia**. 2025. Fostering Contact to Build Interreligious Peace: Mixed-Methods Evidence from Togo and Sierra Leone. [Doctoral thesis, Universiteit Utrecht]. Utrecht University. [https://doi.org/10.33540/3222](https://doi.org/10.33540/3222).
 
 ## Book Chapters and Non-Refereed Articles
+Chen, Kaiyuan, **Julia Köbrich**, Theodora Benesch, and J. Lukas Thürmer. Ablehnung von Kritik: Eine Ursache zunehmender gesellschaftlicher Spaltung? [Forthcoming with Zeitschrift Psychologie in Österreich (PIÖ); Journal of the Association of Austrian Psychologists (BÖP)].
+
 Basedau, Matthias, Lisa Hoffmann, **Julia Köbrich**, and Eric Stollenwerk. 2024. Erfolgsbedingungen interreligiösen Friedens. In I.-J. Werkner (Ed.), Handbuch Religion in Konflikten und Friedensprozessen (pp. 1167–1178). Springer Fachmedien. [https://doi.org/10.1007/978-3-658-44929-2_85](https://doi.org/10.1007/978-3-658-44929-2_85). 
 
 ## Working Papers
