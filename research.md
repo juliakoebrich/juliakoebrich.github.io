@@ -18,7 +18,7 @@ Hoffmann, Lisa, **Julia Köbrich**, Eric Stollenwerk, and Matthias Basedau. 2024
 	
 **Köbrich, Julia**, Borja Martinović, and Tobias H. Stark. 2023. Interreligious Contact and Attitudes in Togo and Sierra Leone: The Role of Ingroup Norms and Individual Preferences. *Peace and Conflict: Journal of Peace Psychology*. 30(3), 400–412. [https://doi.org/10.1037/pac0000702](https://doi.org/10.1037/pac0000702). Replication materials [here](https://doi.org/10.7802/2607)
 
-**Köbrich, Julia**, and Lisa Hoffmann. 2023. What Do We Know about Religion and Interreligious Peace? A Review of the Quantitative Literature. *Politics and Religion* [https://doi.org/10.1017/S1755048323000238(https://doi.org/10.1017/S1755048323000238)].
+**Köbrich, Julia**, and Lisa Hoffmann. 2023. What Do We Know about Religion and Interreligious Peace? A Review of the Quantitative Literature. *Politics and Religion* [https://doi.org/10.1017/S1755048323000238](https://doi.org/10.1017/S1755048323000238).
 
 
 ## Monograph
