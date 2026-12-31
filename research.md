@@ -3,7 +3,7 @@ layout: page
 title:
 ---
 
-## Peer-Reviewed Articles
+### Peer-Reviewed Articles
 Basedau, Matthias, Fredric Lüssenheide, Mora Deitch and **Julia Köbrich**. Explaining Jihadist Violence in sub-Saharan Africa: Deprivation, Ideology, or Opportunity? [Forthcoming with: Terrorism and Political Violence].
 	
 **Köbrich, Julia**, Koffi A. Adaba, Tobias H. Stark, and Borja Martinović. 2026. At Peace? An Exploration of the Reasoning behind the Construals of Peaceful Relations. *Cooperation and Conflict* [https://doi.org/10.1177/00108367261515023](https://doi.org/10.1177/00108367261515023).
@@ -20,15 +20,15 @@ Hoffmann, Lisa, **Julia Köbrich**, Eric Stollenwerk, and Matthias Basedau. 2024
 
 **Köbrich, Julia**, and Lisa Hoffmann. 2023. What Do We Know about Religion and Interreligious Peace? A Review of the Quantitative Literature. *Politics and Religion* [https://doi.org/10.1017/S1755048323000238(https://doi.org/10.1017/S1755048323000238)].
 
-## Monograph
+### Monograph
 **Köbrich, Julia**. 2025. Fostering Contact to Build Interreligious Peace: Mixed-Methods Evidence from Togo and Sierra Leone. [Doctoral thesis, Universiteit Utrecht]. Utrecht University. [https://doi.org/10.33540/3222](https://doi.org/10.33540/3222).
 
-## Book Chapters and Non-Refereed Articles
+### Book Chapters and Non-Refereed Articles
 Chen, Kaiyuan, **Julia Köbrich**, Theodora Benesch, and J. Lukas Thürmer. Ablehnung von Kritik: Eine Ursache zunehmender gesellschaftlicher Spaltung? [Forthcoming with Zeitschrift Psychologie in Österreich (PIÖ); Journal of the Association of Austrian Psychologists (BÖP)].
 
 Basedau, Matthias, Lisa Hoffmann, **Julia Köbrich**, and Eric Stollenwerk. 2024. Erfolgsbedingungen interreligiösen Friedens. In I.-J. Werkner (Ed.), Handbuch Religion in Konflikten und Friedensprozessen (pp. 1167–1178). Springer Fachmedien. [https://doi.org/10.1007/978-3-658-44929-2_85](https://doi.org/10.1007/978-3-658-44929-2_85). 
 
-## Working Papers
+### Working Papers
 **Köbrich, Julia**, Lisa Hoffmann, and Matthias Basedau. Religious Leaders as Promoters of Peace? Experimental evidence from Togo and Sierra Leone.
 
 Benesch, Theodora, **Julia Köbrich**, Kaiyuan Chen, Jibril Nasirudeen, Tosin Tunrayo Olonisakin, Thomas Richter, Martin Rötting, Alexandros Sakellariou, J. Lukas Thürmer. Messenger effects of religious leaders in calls for peaceful interreligious coexistence.
