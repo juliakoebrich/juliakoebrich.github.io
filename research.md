@@ -3,7 +3,7 @@ layout: default
 title: Research
 ---
 
-### Peer-Reviewed Articles
+## Peer-Reviewed Articles
 Basedau, Matthias, Fredric Lüssenheide, Mora Deitch and **Julia Köbrich**. Explaining Jihadist Violence in sub-Saharan Africa: Deprivation, Ideology, or Opportunity? [Forthcoming with: Terrorism and Political Violence].
 	
 **Köbrich, Julia**, Koffi A. Adaba, Tobias H. Stark, and Borja Martinović. 2026. At Peace? An Exploration of the Reasoning behind the Construals of Peaceful Relations. *Cooperation and Conflict* [https://doi.org/10.1177/00108367261515023](https://doi.org/10.1177/00108367261515023).
